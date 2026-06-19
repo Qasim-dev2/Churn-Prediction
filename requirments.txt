@@ -1,0 +1,6 @@
+# CODE BASE TASK 1 VS - Task 1 Streamlit dashboard dependencies
+streamlit>=1.36.0
+pandas>=2.2.0
+numpy>=1.26.0
+scikit-learn>=1.6.0
+plotly>=5.22.0
